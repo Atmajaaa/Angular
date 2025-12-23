@@ -1,0 +1,27 @@
+/* ===== SECTION SPACING ===== */
+.container.my-5 {
+    max-width: 1200px;
+}
+
+/* ===== FAQ SECTION ===== */
+h4 {
+    font-weight: 700;
+    color: #003366;
+}
+
+.accordion-item {
+    border: 1px solid #e3e6ea;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.accordion-button {
+    font-weight: 600;
+    background-color: #f8f9fa;
+    color: #002244;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: aliceblue;
+}

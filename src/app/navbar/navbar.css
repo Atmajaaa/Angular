@@ -1,0 +1,43 @@
+.container-fluid{
+    background-color: white;
+    margin-left: 500;
+}
+#p1{
+    height: 20px;
+}
+
+#navbarSupportedContent{
+    margin-left: 200PX;
+}
+
+#ser{
+    margin-left: 100px;
+}
+
+#in{
+    margin-left: 100px;
+}
+
+button{
+    margin-right: 100px;
+}
+footer{
+    background-color: rgb(38, 38, 96);
+    color: white;
+}
+#bl{
+    color: blue;
+}
+.lis{
+    margin-left: 100px;
+}
+#ab{
+    margin-left: 80px;
+}
+#carouselExampleSlidesOnly{
+    size: 50px;
+}
+
+#cu{
+    margin-left: 100px;
+}
